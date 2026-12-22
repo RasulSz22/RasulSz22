@@ -30,3 +30,10 @@ I’ve built an online store for 250+ gaming products and a dashboard for managi
 **Data** · SQL Server, Azure SQL Database, T-SQL, Dapper, stored procedures, indexing  
 **Frontend** · React, TypeScript, JavaScript, HTML, CSS, Vite  
 **Tools** · Docker Compose, Azure App Service, Git, Swagger UI, Playwright
+
+## GitHub activity
+
+<p align="center">
+  <img src="./assets/stats.svg" width="49%" alt="Public repositories, followers, stars received and language count">
+  <img src="./assets/languages.svg" width="49%" alt="Language share by code size in original public projects">
+</p>
