@@ -18,18 +18,19 @@ I’ve built an online store for 250+ gaming products and a dashboard for managi
 
 | Project | What I built |
 | :--- | :--- |
-| [**NVEventFullProject**](https://github.com/RasulSz22/NVEventFullProject) | An event booking platform with seat availability checks, role-based access and a React client. Built with .NET 9, EF Core, SQL Server and Docker Compose. |
-| [**MyShopping.API**](https://github.com/RasulSz22/MyShopping.API) | A REST API for managing products and user access. I separated business rules from database operations using ASP.NET Core and EF Core. |
+| [**Vela DigitalBank**](https://github.com/RasulSz22/VelaDigitalBank) · [Case study](https://rasulsabziyev.netlify.app/vela/) | I built a banking simulator with React and 40 API endpoints across three .NET services. I tested concurrent transfers, duplicate requests and notification delivery after a RabbitMQ consumer outage. |
+| [**NVEventFullProject**](https://github.com/RasulSz22/NVEventFullProject) · [Case study](https://rasulsabziyev.netlify.app/nvevent/) | I built NV Bilet with React, ASP.NET Core and SQL Server. Its 21 endpoints support event discovery and booking. I used serializable transactions to prevent two customers from reserving the last seat. |
+| [**MyShopping.API**](https://github.com/RasulSz22/MyShopping.API) | I developed 38 REST endpoints for an e-commerce platform, separating business rules from data access with ASP.NET Core and EF Core. |
 | [**C# & SQL Interview Questions**](https://github.com/RasulSz22/C-MSSQL-Interview-Questions) | A collection of short questions and answers in Azerbaijani for developers preparing for technical interviews. |
 
 ## Tech stack
 
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,react,ts,js,docker,azure,git,visualstudio,vscode&amp;theme=dark" width="490" alt="C#, .NET, Node.js, React, TypeScript, JavaScript, Docker, Azure, Git, Visual Studio and VS Code"></a>
 
-**Backend** · ASP.NET Core Web API, MVC, Entity Framework Core, LINQ, JWT, FluentValidation  
-**Data** · SQL Server, Azure SQL Database, T-SQL, Dapper, stored procedures, indexing  
+**Backend** · ASP.NET Core Web API, MVC, Entity Framework Core, LINQ, JWT, FluentValidation, YARP  
+**Data** · SQL Server, Azure SQL Database, T-SQL, Redis, Dapper, stored procedures, indexing  
 **Frontend** · React, TypeScript, JavaScript, HTML, CSS, Vite  
-**Tools** · Docker Compose, Azure App Service, Git, Swagger UI, Playwright
+**Tools** · Docker Compose, RabbitMQ, Azure App Service, GitHub Actions, Swagger UI, xUnit, Playwright
 
 ## GitHub activity
 
